@@ -1,0 +1,3 @@
+# DEPLOY.md is an ops note. Keep it out of the published site (it was live at sealegs.me/DEPLOY).
+exclude:
+  - DEPLOY.md

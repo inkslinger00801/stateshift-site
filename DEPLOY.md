@@ -32,6 +32,9 @@ The same site files are tracked twice:
 
 Commit every site change in **both**. Committing in the app repo publishes nothing.
 
+`_config.yml` excludes this file from the published site, so it is not served at sealegs.me/DEPLOY.
+It is still readable in the public `stateshift-site` repo.
+
 ## Publishing a change
 
 ```bash
